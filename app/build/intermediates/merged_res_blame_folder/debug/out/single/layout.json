@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\activity_habits.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_habits.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\item_habit.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\item_habit.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-mergeDebugResources-57:/layout/activity_habits.xml",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_habits.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\dialog_log_mood.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\dialog_log_mood.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\item_mood.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\item_mood.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-mergeDebugResources-57:/layout/item_mood.xml",
+        "source": "com.habittracker.wellness.app-main-60:/layout/item_mood.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-mergeDebugResources-57:/layout/activity_main.xml",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-mergeDebugResources-57:/layout/activity_settings.xml",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\widget_habit_progress.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\widget_habit_progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-mergeDebugResources-57:/layout/item_habit.xml",
+        "source": "com.habittracker.wellness.app-main-60:/layout/item_habit.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\activity_mood_journal.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_mood_journal.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\activity_mood_trends.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_mood_trends.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-mergeDebugResources-57:\\layout\\dialog_add_habit.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\dialog_add_habit.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-mergeDebugResources-57:/layout/activity_mood_journal.xml",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_mood_journal.xml"
+    }
+]

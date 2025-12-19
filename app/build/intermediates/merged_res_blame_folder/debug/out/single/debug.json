@@ -1,0 +1,262 @@
+[
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_dialog_log_mood.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\dialog_log_mood.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_complete_selector.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_complete_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_ic_delete.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_button_edit_bg.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/button_edit_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_edit_selector.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_edit_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_activity_mood_journal.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_mood_journal.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/layout_item_mood.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/layout/item_mood.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/layout_activity_habits.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_habits.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_ic_home.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_complete_bg.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_complete_bg.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_button_complete_selector.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/button_complete_selector.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/layout_item_habit.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/layout/item_habit.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_button_edit_selector.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/button_edit_selector.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/color_nav_item_color_selector.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/color/nav_item_color_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_ic_water_drop.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\ic_water_drop.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\color_nav_item_color_selector.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\color\\nav_item_color_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_trends_bg.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_trends_bg.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_ic_habits.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/ic_habits.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_dialog_add_habit.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\dialog_add_habit.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_widget_preview.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\widget_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_delete_bg.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_delete_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout-sw600dp_activity_main.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout-sw600dp\\activity_main.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_button_complete_bg.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/button_complete_bg.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_button_log_mood_selector.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/button_log_mood_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_activity_habits.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_habits.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_button_delete_selector.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/button_delete_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_delete_selector.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_delete_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_activity_mood_trends.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_mood_trends.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_widget_background.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\widget_background.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/layout_activity_main.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_ic_settings.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_item_habit.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\item_habit.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_trends_selector.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_trends_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_log_mood_selector.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_log_mood_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_ic_mood.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/ic_mood.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_button_delete_bg.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/button_delete_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_widget_habit_progress.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\widget_habit_progress.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/drawable_ic_edit.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_button_edit_bg.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\button_edit_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\xml_habit_widget_info.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\xml\\habit_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/layout_activity_settings.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_ic_mood.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\ic_mood.xml"
+    },
+    {
+        "merged": "com.habittracker.wellness.app-merged_res-58:/layout_activity_mood_journal.xml.flat",
+        "source": "com.habittracker.wellness.app-main-60:/layout/activity_mood_journal.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\layout_item_mood.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\layout\\item_mood.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-merged_res-58:\\drawable_ic_habits.xml.flat",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.2.1\\com.habittracker.wellness.app-main-60:\\drawable\\ic_habits.xml"
+    }
+]
